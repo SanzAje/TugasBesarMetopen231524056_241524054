@@ -1,0 +1,3 @@
+Model,dAUC,CI95_low,CI95_high,p_one_sided
+LogReg,-0.0087,-0.0346,0.0162,0.764
+HistGB,0.0198,-0.0186,0.0561,0.158
